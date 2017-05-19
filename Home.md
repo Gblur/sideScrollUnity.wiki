@@ -1,7 +1,13 @@
 To Do List
 
-Background 
-Flight Controller Script 
-Final Boss 
- -Animation
- -damage sprites
+1. Background 
+
+1. Flight Controller Script   
+
+1. Final Boss  
+1.  
+1.  -Animation
+1.  -damage sprites
+
+
+1. Start Screen
